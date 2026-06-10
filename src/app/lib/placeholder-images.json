@@ -1,0 +1,17 @@
+
+{
+  "placeholderImages": [
+    {
+      "id": "hero-green",
+      "description": "Lush forest landscape representing sustainability",
+      "imageUrl": "https://picsum.photos/seed/green1/1200/600",
+      "imageHint": "lush forest"
+    },
+    {
+      "id": "nature-abstract",
+      "description": "Abstract green leaves",
+      "imageUrl": "https://picsum.photos/seed/green2/600/400",
+      "imageHint": "green leaves"
+    }
+  ]
+}
